@@ -22,3 +22,4 @@ NOT tested: the running web app against a real Supabase project, realtime sync, 
 
 ## Known limitations
 No drag-and-drop (tap arrows only); the editor changes only time, points and one photo per question; photos are not included (use images you have rights to); the rate limiter is per server instance; a 6-digit PIN can be guessed by brute force; the welcome montage is not built. Event documents (script, SOP, scoring, concept guide, manuals, offline kit) are in the separate Event Pack document.
+
